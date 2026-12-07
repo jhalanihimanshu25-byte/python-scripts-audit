@@ -61,7 +61,7 @@ python --version
 Open your terminal or command prompt and run:
 
 ```bash
-git clone <https://github.com/jhalanihimanshu25-byte/python-scripts-audit.git>
+git clone- https://github.com/jhalanihimanshu25-byte/python-scripts-audit.git
 ```
 
 ### 3. Navigate to the Project Directory
